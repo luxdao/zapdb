@@ -1,6 +1,6 @@
 module github.com/luxfi/zapdb
 
-go 1.26.4
+go 1.27.1
 
 require (
 	github.com/cespare/xxhash/v2 v2.3.0
