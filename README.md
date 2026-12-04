@@ -2,7 +2,7 @@
 
 # BadgerDB
 
-[![Open in Hanzo](https://hanzo.app/badges/open-in-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/luxfi/zapdb&ref=main&action=open) [![Edit with Hanzo](https://hanzo.app/badges/edit-with-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/luxfi/zapdb&ref=main&action=edit)
+[![Open in Hanzo](https://hanzo.app/badges/open-in-hanzo.svg)](https://hanzo.app/dev/open?repo=lux.network/zapdb&ref=main&action=open) [![Edit with Hanzo](https://hanzo.app/badges/edit-with-hanzo.svg)](https://hanzo.app/dev/open?repo=lux.network/zapdb&ref=main&action=edit)
 
 [![Go Reference](https://pkg.go.dev/badge/github.com/dgraph-io/badger/v4.svg)](https://pkg.go.dev/github.com/dgraph-io/badger/v4)
 [![Go Report Card](https://goreportcard.com/badge/github.com/dgraph-io/badger/v4)](https://goreportcard.com/report/github.com/dgraph-io/badger/v4)
@@ -278,7 +278,7 @@ implementation details.
 ## Encrypted Streaming Replication
 
 The Replicator continuously streams incremental backups to S3, encrypted with
-`luxfi/age` (X25519, upgradeable to X-Wing/ML-KEM-768). Data is serialized in
+`lux.network/age` (X25519, upgradeable to X-Wing/ML-KEM-768). Data is serialized in
 the ZAP binary format (not protobuf).
 
 File extensions: `.zap` (plaintext), `.zap.age` (encrypted).
@@ -288,7 +288,7 @@ S3 path convention: `{prefix}/{service}/{pod}/{version}.zap.age`
 Compatible with any S3-compatible object storage (MinIO, AWS S3, etc.).
 
 ```go
-import "github.com/luxfi/zapdb/v4"
+import "lux.network/zapdb/v4"
 
 r, _ := zapdb.NewReplicator(db, zapdb.ReplicatorConfig{
     Bucket:       "my-bucket",
@@ -296,7 +296,7 @@ r, _ := zapdb.NewReplicator(db, zapdb.ReplicatorConfig{
     AccessKey:    os.Getenv("S3_ACCESS_KEY"),
     SecretKey:    os.Getenv("S3_SECRET_KEY"),
     Path:         "zapdb/node-0",
-    AgeRecipient: recipient, // luxfi/age X25519 or X-Wing
+    AgeRecipient: recipient, // lux.network/age X25519 or X-Wing
     Interval:     time.Second,
 })
 go r.Start(ctx)

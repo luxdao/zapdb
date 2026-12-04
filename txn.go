@@ -18,7 +18,7 @@ import (
 	"sync/atomic"
 
 	"github.com/dgraph-io/ristretto/v2/z"
-	"github.com/luxfi/zapdb/y"
+	"lux.network/zapdb/y"
 )
 
 type oracle struct {

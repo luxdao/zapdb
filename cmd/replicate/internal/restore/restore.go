@@ -15,12 +15,12 @@ import (
 
 	"github.com/hanzoai/vfs"
 	"github.com/hanzoai/vfs/pkg/backend"
-	log "github.com/luxfi/log"
-	zapdb "github.com/luxfi/zapdb"
+	log "lux.network/log"
+	zapdb "lux.network/zapdb"
 
-	"github.com/luxfi/zapdb/cmd/replicate/internal/manifest"
-	"github.com/luxfi/zapdb/cmd/replicate/internal/replica"
-	"github.com/luxfi/zapdb/cmd/replicate/internal/state"
+	"lux.network/zapdb/cmd/replicate/internal/manifest"
+	"lux.network/zapdb/cmd/replicate/internal/replica"
+	"lux.network/zapdb/cmd/replicate/internal/state"
 )
 
 // Config wires a single restore run.

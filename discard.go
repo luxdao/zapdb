@@ -13,7 +13,7 @@ import (
 	"sync"
 
 	"github.com/dgraph-io/ristretto/v2/z"
-	"github.com/luxfi/zapdb/y"
+	"lux.network/zapdb/y"
 )
 
 // discardStats keeps track of the amount of data that could be discarded for

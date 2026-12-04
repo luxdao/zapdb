@@ -12,8 +12,8 @@ import (
 	"math"
 	"sync"
 
-	"github.com/luxfi/zapdb/table"
-	"github.com/luxfi/zapdb/y"
+	"lux.network/zapdb/table"
+	"lux.network/zapdb/y"
 )
 
 type keyRange struct {

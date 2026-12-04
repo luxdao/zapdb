@@ -12,7 +12,7 @@ import (
 	"os"
 	"testing"
 
-	"github.com/luxfi/age"
+	"lux.network/age"
 	"github.com/stretchr/testify/require"
 )
 

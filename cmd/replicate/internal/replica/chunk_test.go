@@ -10,7 +10,7 @@ import (
 	"github.com/hanzoai/vfs"
 	"github.com/hanzoai/vfs/pkg/backend"
 	_ "github.com/hanzoai/vfs/pkg/backend/file"
-	"github.com/luxfi/age"
+	"lux.network/age"
 	"github.com/stretchr/testify/require"
 )
 

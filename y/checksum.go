@@ -11,7 +11,7 @@ import (
 
 	"github.com/cespare/xxhash/v2"
 
-	"github.com/luxfi/zapdb/pb"
+	"lux.network/zapdb/pb"
 )
 
 // ErrChecksumMismatch is returned at checksum mismatch.

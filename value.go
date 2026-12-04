@@ -25,7 +25,7 @@ import (
 	"go.opentelemetry.io/otel/attribute"
 
 	"github.com/dgraph-io/ristretto/v2/z"
-	"github.com/luxfi/zapdb/y"
+	"lux.network/zapdb/y"
 )
 
 // maxVlogFileSize is the maximum size of the vlog file which can be created. Vlog Offset is of

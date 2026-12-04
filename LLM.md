@@ -1,7 +1,7 @@
 # Hanzo Zapdb
 
 ## Overview
-Go module: github.com/luxfi/zapdb/v4
+Go module: lux.network/zapdb/v4
 
 ## Tech Stack
 - **Language**: Go
@@ -35,7 +35,7 @@ K8s wiring lives in `deploy/replicate/`: `sidecar.yaml`, `init-container.yaml`,
 plus a helm chart under `deploy/replicate/chart/`. Operator wires these
 patches onto the lqd StatefulSet — no separate Deployment.
 
-Folded in from the standalone `luxfi/zapdb-replicate` repo (2026-06-07):
+Folded in from the standalone `lux.network/zapdb-replicate` repo (2026-06-07):
 that repo was duplicate scaffolding around ZapDB's native streaming-
 replication API. Canonical home is here.
 

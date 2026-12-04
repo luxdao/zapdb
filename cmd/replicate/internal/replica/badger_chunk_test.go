@@ -6,7 +6,7 @@ import (
 	"io"
 	"testing"
 
-	zapdb "github.com/luxfi/zapdb"
+	zapdb "lux.network/zapdb"
 	"github.com/stretchr/testify/require"
 )
 

@@ -23,8 +23,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/luxfi/age"
-	"github.com/luxfi/zapdb/options"
+	"lux.network/age"
+	"lux.network/zapdb/options"
 )
 
 func ioCopy(w io.Writer, r io.Reader) (int64, error) { return io.Copy(w, r) }

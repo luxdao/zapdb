@@ -22,7 +22,7 @@ import (
 	"sync/atomic"
 	"unsafe"
 
-	zapdb "github.com/luxfi/zapdb"
+	zapdb "lux.network/zapdb"
 )
 
 // ═══════════════════════════════════════════════════════════════════════

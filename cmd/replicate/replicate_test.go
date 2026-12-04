@@ -20,12 +20,12 @@ import (
 	"github.com/hanzoai/vfs"
 	"github.com/hanzoai/vfs/pkg/backend"
 	_ "github.com/hanzoai/vfs/pkg/backend/file"
-	"github.com/luxfi/age"
-	zapdb "github.com/luxfi/zapdb"
+	"lux.network/age"
+	zapdb "lux.network/zapdb"
 	"github.com/stretchr/testify/require"
 
-	"github.com/luxfi/zapdb/cmd/replicate/internal/manifest"
-	"github.com/luxfi/zapdb/cmd/replicate/internal/replica"
+	"lux.network/zapdb/cmd/replicate/internal/manifest"
+	"lux.network/zapdb/cmd/replicate/internal/replica"
 )
 
 func TestReplicateRestoreRoundTrip(t *testing.T) {

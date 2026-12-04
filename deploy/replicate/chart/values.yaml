@@ -1,7 +1,7 @@
 image:
-  repository: ghcr.io/luxfi/zapdb-replicate
-  # Image is built from luxfi/zapdb (build context = repo root, Dockerfile = deploy/replicate/Dockerfile).
-  # Tag tracks the luxfi/zapdb release (one binary cut from the parent module).
+  repository: oci.hanzo.ai/luxdao/zapdb-replicate
+  # Image is built from lux.network/zapdb (build context = repo root, Dockerfile = deploy/replicate/Dockerfile).
+  # Tag tracks the lux.network/zapdb release (one binary cut from the parent module).
   tag: v0.1.0
   pullPolicy: IfNotPresent
 

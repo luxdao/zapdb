@@ -35,10 +35,10 @@ import (
 	"github.com/hanzoai/vfs/pkg/backend"
 	_ "github.com/hanzoai/vfs/pkg/backend/file"
 	_ "github.com/hanzoai/vfs/pkg/backend/s3"
-	"github.com/luxfi/age"
+	"lux.network/age"
 
-	"github.com/luxfi/zapdb/cmd/replicate/internal/replica"
-	"github.com/luxfi/zapdb/cmd/replicate/internal/restore"
+	"lux.network/zapdb/cmd/replicate/internal/replica"
+	"lux.network/zapdb/cmd/replicate/internal/restore"
 )
 
 var version = "dev"
@@ -286,7 +286,7 @@ func ageSchemeLabel(rep ReplicaConfig) string {
 	if rep.AgeRecipientsPath == "" {
 		return "none"
 	}
-	return "age" // luxfi/age handles X25519+ML-KEM-768 transparently
+	return "age" // lux.network/age handles X25519+ML-KEM-768 transparently
 }
 
 func openReplica(ctx context.Context, url, recipsPath, keyPath string, cacheBytes int64) (backend.Backend, *vfs.VFS, error) {

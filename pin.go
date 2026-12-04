@@ -9,8 +9,8 @@ import (
 	"sync"
 	"time"
 
-	"github.com/luxfi/zapdb/table"
-	"github.com/luxfi/zapdb/y"
+	"lux.network/zapdb/table"
+	"lux.network/zapdb/y"
 )
 
 // How long a pin lives when the caller does not say.

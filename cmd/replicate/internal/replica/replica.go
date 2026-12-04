@@ -8,11 +8,11 @@ import (
 
 	"github.com/hanzoai/vfs"
 	"github.com/hanzoai/vfs/pkg/backend"
-	log "github.com/luxfi/log"
-	zapdb "github.com/luxfi/zapdb"
+	log "lux.network/log"
+	zapdb "lux.network/zapdb"
 
-	"github.com/luxfi/zapdb/cmd/replicate/internal/manifest"
-	"github.com/luxfi/zapdb/cmd/replicate/internal/state"
+	"lux.network/zapdb/cmd/replicate/internal/manifest"
+	"lux.network/zapdb/cmd/replicate/internal/state"
 )
 
 // Replica is a single (database, backend) pair that the daemon ticks
@@ -205,7 +205,7 @@ func (r *Replica) cycle(ctx context.Context) error {
 
 // openReadOnly opens the underlying BadgerDB in read-only mode with
 // BypassLockGuard so we coexist with a running luxd. We do not use the
-// high-level luxfi/database/zapdb wrapper because it forces SyncWrites
+// high-level lux.network/database/zapdb wrapper because it forces SyncWrites
 // + GC goroutines that fight a primary writer.
 func openReadOnly(path string) (*zapdb.DB, error) {
 	opts := zapdb.DefaultOptions(path)

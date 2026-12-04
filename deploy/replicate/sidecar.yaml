@@ -21,14 +21,14 @@ spec:
     spec:
       containers:
         - name: luxd
-          image: ghcr.io/luxfi/node:v1.27.6
+          image: oci.hanzo.ai/luxdao/node:v1.27.6
           args: ["--data-dir=/data", "--network-id=mainnet"]
           volumeMounts:
             - name: data
               mountPath: /data
 
         - name: zapdb-replicate
-          image: ghcr.io/luxfi/zapdb-replicate:v0.1.0
+          image: oci.hanzo.ai/luxdao/zapdb-replicate:v0.1.0
           imagePullPolicy: IfNotPresent
           args:
             - replicate

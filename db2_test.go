@@ -25,10 +25,10 @@ import (
 	"github.com/stretchr/testify/require"
 
 	"github.com/dgraph-io/ristretto/v2/z"
-	"github.com/luxfi/zapdb/options"
-	"github.com/luxfi/zapdb/pb"
-	"github.com/luxfi/zapdb/table"
-	"github.com/luxfi/zapdb/y"
+	"lux.network/zapdb/options"
+	"lux.network/zapdb/pb"
+	"lux.network/zapdb/table"
+	"lux.network/zapdb/y"
 )
 
 func TestTruncateVlogWithClose(t *testing.T) {

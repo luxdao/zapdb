@@ -1,4 +1,4 @@
-# Build context must be the repo root (luxfi/zapdb).
+# Build context must be the repo root (lux.network/zapdb).
 # docker build -t zapdb-replicate -f deploy/replicate/Dockerfile .
 FROM golang:1.26.5-bookworm AS build
 ENV GOTOOLCHAIN=auto

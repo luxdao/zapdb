@@ -17,7 +17,7 @@ import (
 
 	"github.com/stretchr/testify/require"
 
-	"github.com/luxfi/zapdb/y"
+	"lux.network/zapdb/y"
 )
 
 const arenaSize = 1 << 20

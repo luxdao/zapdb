@@ -14,10 +14,10 @@ import (
 
 	"github.com/stretchr/testify/require"
 
-	"github.com/luxfi/zapdb/fb"
-	"github.com/luxfi/zapdb/options"
-	"github.com/luxfi/zapdb/pb"
-	"github.com/luxfi/zapdb/y"
+	"lux.network/zapdb/fb"
+	"lux.network/zapdb/options"
+	"lux.network/zapdb/pb"
+	"lux.network/zapdb/y"
 	"github.com/dgraph-io/ristretto/v2"
 )
 

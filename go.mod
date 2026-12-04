@@ -1,4 +1,4 @@
-module github.com/luxfi/zapdb
+module lux.network/zapdb
 
 go 1.27.1
 
@@ -10,8 +10,8 @@ require (
 	github.com/hanzoai/vfs v0.4.3
 	github.com/hanzos3/go v1.0.2
 	github.com/klauspost/compress v1.18.5
-	github.com/luxfi/age v1.6.0
-	github.com/luxfi/log v1.4.3
+	lux.network/age v1.6.1
+	lux.network/log v1.6.4
 	github.com/spf13/cobra v1.10.2
 	github.com/stretchr/testify v1.11.1
 	go.opentelemetry.io/contrib/zpages v0.62.0
