@@ -12,8 +12,8 @@ import (
 	"os"
 	"time"
 
-	"github.com/luxfi/zapdb/table"
-	"github.com/luxfi/zapdb/y"
+	"lux.network/zapdb/table"
+	"lux.network/zapdb/y"
 )
 
 func (s *levelsController) validate() error {

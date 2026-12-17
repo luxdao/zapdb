@@ -7,7 +7,7 @@ import (
 	"fmt"
 	"time"
 
-	"github.com/hanzoai/vfs/pkg/backend"
+	"hanzo.ai/vfs/pkg/backend"
 )
 
 // Store reads + writes manifests through a backend.Backend, using the
@@ -42,7 +42,7 @@ func (s *Store) PutManifest(ctx context.Context, m *Manifest) (string, error) {
 // GetManifest fetches and decodes a manifest by key (e.g.
 // "manifests/20260606T040000Z.json").
 func (s *Store) GetManifest(ctx context.Context, key string) (*Manifest, error) {
-	body, err := s.be.Get(ctx, key)
+	body, _, err := s.be.Get(ctx, key, backend.Unbounded)
 	if err != nil {
 		return nil, fmt.Errorf("manifest: get %s: %w", key, err)
 	}
@@ -75,7 +75,7 @@ func (s *Store) PutHead(ctx context.Context, h *HEAD) error {
 // GetHead reads HEAD. Returns (nil, nil) if HEAD does not exist yet
 // (fresh prefix). Any other error is wrapped.
 func (s *Store) GetHead(ctx context.Context) (*HEAD, error) {
-	body, err := s.be.Get(ctx, HeadKey)
+	body, _, err := s.be.Get(ctx, HeadKey, backend.Unbounded)
 	if err != nil {
 		if errors.Is(err, backend.ErrNotFound) {
 			return nil, nil
@@ -107,7 +107,8 @@ func (s *Store) ListIncrements(ctx context.Context) ([]string, error) {
 func (s *Store) listManifestsByType(ctx context.Context, t Type) ([]string, error) {
 	keys, errs := s.be.List(ctx, ManifestPrefix)
 	var out []string
-	for k := range keys {
+	for obj := range keys {
+		k := obj.Key
 		m, err := s.GetManifest(ctx, k)
 		if err != nil {
 			return nil, err

@@ -14,8 +14,8 @@ import (
 	"io"
 
 	"github.com/dgraph-io/ristretto/v2/z"
-	"github.com/luxfi/zapdb/pb"
-	"github.com/luxfi/zapdb/y"
+	"lux.network/zapdb/pb"
+	"lux.network/zapdb/y"
 )
 
 // flushThreshold determines when a buffer will be flushed. When performing a

@@ -25,12 +25,12 @@ import (
 
 	"github.com/dgraph-io/ristretto/v2"
 	"github.com/dgraph-io/ristretto/v2/z"
-	"github.com/luxfi/zapdb/fb"
-	"github.com/luxfi/zapdb/options"
-	"github.com/luxfi/zapdb/pb"
-	"github.com/luxfi/zapdb/skl"
-	"github.com/luxfi/zapdb/table"
-	"github.com/luxfi/zapdb/y"
+	"lux.network/zapdb/fb"
+	"lux.network/zapdb/options"
+	"lux.network/zapdb/pb"
+	"lux.network/zapdb/skl"
+	"lux.network/zapdb/table"
+	"lux.network/zapdb/y"
 )
 
 var (

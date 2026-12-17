@@ -8,7 +8,7 @@ package table
 import (
 	"bytes"
 
-	"github.com/luxfi/zapdb/y"
+	"lux.network/zapdb/y"
 )
 
 // MergeIterator merges multiple iterators.

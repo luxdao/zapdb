@@ -5,11 +5,11 @@ import (
 	"fmt"
 	"sort"
 
-	"github.com/hanzoai/vfs"
-	"github.com/hanzoai/vfs/pkg/backend"
-	log "github.com/luxfi/log"
+	vfs "lux.network/zapdb/cmd/replicate/internal/blockstore"
+	"hanzo.ai/vfs/pkg/backend"
+	log "lux.network/log"
 
-	"github.com/luxfi/zapdb/cmd/replicate/internal/manifest"
+	"lux.network/zapdb/cmd/replicate/internal/manifest"
 )
 
 // PruneConfig wires a single prune run.

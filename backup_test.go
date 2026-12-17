@@ -18,7 +18,7 @@ import (
 
 	"github.com/stretchr/testify/require"
 
-	"github.com/luxfi/zapdb/pb"
+	"lux.network/zapdb/pb"
 )
 
 func TestBackupRestore1(t *testing.T) {

@@ -31,14 +31,14 @@ import (
 	"github.com/spf13/cobra"
 	"gopkg.in/yaml.v3"
 
-	"github.com/hanzoai/vfs"
-	"github.com/hanzoai/vfs/pkg/backend"
-	_ "github.com/hanzoai/vfs/pkg/backend/file"
-	_ "github.com/hanzoai/vfs/pkg/backend/s3"
-	"github.com/luxfi/age"
+	vfs "lux.network/zapdb/cmd/replicate/internal/blockstore"
+	"hanzo.ai/vfs/pkg/backend"
+	_ "hanzo.ai/vfs/pkg/backend/file"
+	_ "hanzo.ai/vfs/pkg/backend/s3"
+	"lux.network/age"
 
-	"github.com/luxfi/zapdb/cmd/replicate/internal/replica"
-	"github.com/luxfi/zapdb/cmd/replicate/internal/restore"
+	"lux.network/zapdb/cmd/replicate/internal/replica"
+	"lux.network/zapdb/cmd/replicate/internal/restore"
 )
 
 var version = "dev"

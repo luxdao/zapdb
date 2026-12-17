@@ -23,9 +23,9 @@ import (
 	"sync/atomic"
 
 	"github.com/dgraph-io/ristretto/v2/z"
-	"github.com/luxfi/zapdb/pb"
-	"github.com/luxfi/zapdb/skl"
-	"github.com/luxfi/zapdb/y"
+	"lux.network/zapdb/pb"
+	"lux.network/zapdb/skl"
+	"lux.network/zapdb/y"
 )
 
 // memTable structure stores a skiplist and a corresponding WAL. Writes to memTable are written

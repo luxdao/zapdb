@@ -23,9 +23,9 @@ import (
 	"github.com/spf13/cobra"
 
 	"github.com/dgraph-io/ristretto/v2/z"
-	"github.com/luxfi/zapdb"
-	"github.com/luxfi/zapdb/pb"
-	"github.com/luxfi/zapdb/y"
+	"lux.network/zapdb"
+	"lux.network/zapdb/pb"
+	"lux.network/zapdb/y"
 )
 
 var testCmd = &cobra.Command{

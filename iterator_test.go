@@ -17,9 +17,9 @@ import (
 
 	"github.com/stretchr/testify/require"
 
-	"github.com/luxfi/zapdb/options"
-	"github.com/luxfi/zapdb/table"
-	"github.com/luxfi/zapdb/y"
+	"lux.network/zapdb/options"
+	"lux.network/zapdb/table"
+	"lux.network/zapdb/y"
 )
 
 type tableMock struct {

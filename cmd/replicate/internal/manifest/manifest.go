@@ -19,7 +19,7 @@ import (
 	"sort"
 	"time"
 
-	"github.com/hanzoai/vfs"
+	vfs "lux.network/zapdb/cmd/replicate/internal/blockstore"
 )
 
 // Type names the snapshot category.

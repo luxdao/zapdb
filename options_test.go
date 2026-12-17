@@ -9,7 +9,7 @@ import (
 	"reflect"
 	"testing"
 
-	"github.com/luxfi/zapdb/options"
+	"lux.network/zapdb/options"
 )
 
 func TestOptions(t *testing.T) {

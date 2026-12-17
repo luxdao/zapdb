@@ -9,7 +9,7 @@ import (
 	"fmt"
 	"io"
 
-	"github.com/hanzoai/vfs"
+	vfs "lux.network/zapdb/cmd/replicate/internal/blockstore"
 )
 
 // ChunkWriter buffers an io.Writer stream into vfs.BlockSize pages and

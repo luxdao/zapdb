@@ -12,8 +12,8 @@ import (
 
 	"github.com/stretchr/testify/require"
 
-	"github.com/luxfi/zapdb"
-	"github.com/luxfi/zapdb/y"
+	"lux.network/zapdb"
+	"lux.network/zapdb/y"
 )
 
 func TestRotate(t *testing.T) {

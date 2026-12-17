@@ -12,8 +12,8 @@ import (
 
 	"github.com/spf13/cobra"
 
-	"github.com/luxfi/zapdb"
-	"github.com/luxfi/zapdb/options"
+	"lux.network/zapdb"
+	"lux.network/zapdb/options"
 )
 
 var flattenCmd = &cobra.Command{

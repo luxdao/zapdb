@@ -12,7 +12,7 @@ import (
 
 	"github.com/spf13/cobra"
 
-	"github.com/luxfi/zapdb"
+	"lux.network/zapdb"
 )
 
 var bo = struct {

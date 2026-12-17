@@ -18,9 +18,9 @@ import (
 	"path/filepath"
 	"sync"
 
-	"github.com/luxfi/zapdb/options"
-	"github.com/luxfi/zapdb/pb"
-	"github.com/luxfi/zapdb/y"
+	"lux.network/zapdb/options"
+	"lux.network/zapdb/pb"
+	"lux.network/zapdb/y"
 )
 
 // Manifest represents the contents of the MANIFEST file in a Badger store.

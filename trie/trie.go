@@ -10,8 +10,8 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/luxfi/zapdb/pb"
-	"github.com/luxfi/zapdb/y"
+	"lux.network/zapdb/pb"
+	"lux.network/zapdb/y"
 )
 
 type node struct {

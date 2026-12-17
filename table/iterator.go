@@ -11,8 +11,8 @@ import (
 	"io"
 	"sort"
 
-	"github.com/luxfi/zapdb/fb"
-	"github.com/luxfi/zapdb/y"
+	"lux.network/zapdb/fb"
+	"lux.network/zapdb/y"
 )
 
 type blockIterator struct {

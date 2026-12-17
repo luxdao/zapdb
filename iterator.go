@@ -15,8 +15,8 @@ import (
 	"time"
 
 	"github.com/dgraph-io/ristretto/v2/z"
-	"github.com/luxfi/zapdb/table"
-	"github.com/luxfi/zapdb/y"
+	"lux.network/zapdb/table"
+	"lux.network/zapdb/y"
 )
 
 type prefetchStatus uint8

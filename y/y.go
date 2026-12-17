@@ -20,7 +20,7 @@ import (
 	"time"
 	"unsafe"
 
-	"github.com/luxfi/zapdb/pb"
+	"lux.network/zapdb/pb"
 	"github.com/dgraph-io/ristretto/v2/z"
 )
 

@@ -14,7 +14,7 @@ import (
 	"github.com/dustin/go-humanize"
 	"go.opentelemetry.io/contrib/zpages"
 
-	"github.com/luxfi/zapdb/badger/cmd"
+	"lux.network/zapdb/badger/cmd"
 	"github.com/dgraph-io/ristretto/v2/z"
 )
 

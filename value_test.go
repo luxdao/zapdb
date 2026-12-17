@@ -19,7 +19,7 @@ import (
 	humanize "github.com/dustin/go-humanize"
 	"github.com/stretchr/testify/require"
 
-	"github.com/luxfi/zapdb/y"
+	"lux.network/zapdb/y"
 )
 
 func TestDynamicValueThreshold(t *testing.T) {

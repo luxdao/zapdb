@@ -10,8 +10,8 @@ import (
 	"sort"
 	"sync"
 
-	"github.com/luxfi/zapdb/table"
-	"github.com/luxfi/zapdb/y"
+	"lux.network/zapdb/table"
+	"lux.network/zapdb/y"
 )
 
 type levelHandler struct {

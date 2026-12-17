@@ -4,7 +4,7 @@ import (
 	"bytes"
 	"testing"
 
-	zapdb "github.com/luxfi/zapdb"
+	zapdb "lux.network/zapdb"
 	"github.com/stretchr/testify/require"
 )
 

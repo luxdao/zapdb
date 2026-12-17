@@ -7,10 +7,10 @@ import (
 	"io"
 	"testing"
 
-	"github.com/hanzoai/vfs"
-	"github.com/hanzoai/vfs/pkg/backend"
-	_ "github.com/hanzoai/vfs/pkg/backend/file"
-	"github.com/luxfi/age"
+	vfs "lux.network/zapdb/cmd/replicate/internal/blockstore"
+	"hanzo.ai/vfs/pkg/backend"
+	_ "hanzo.ai/vfs/pkg/backend/file"
+	"lux.network/age"
 	"github.com/stretchr/testify/require"
 )
 

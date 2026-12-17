@@ -5,7 +5,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/hanzoai/vfs"
+	vfs "lux.network/zapdb/cmd/replicate/internal/blockstore"
 	"github.com/stretchr/testify/require"
 )
 

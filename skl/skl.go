@@ -26,7 +26,7 @@ import (
 	"sync/atomic"
 	"unsafe"
 
-	"github.com/luxfi/zapdb/y"
+	"lux.network/zapdb/y"
 	"github.com/dgraph-io/ristretto/v2/z"
 )
 

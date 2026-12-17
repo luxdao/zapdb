@@ -16,8 +16,8 @@ import (
 	humanize "github.com/dustin/go-humanize"
 
 	"github.com/dgraph-io/ristretto/v2/z"
-	"github.com/luxfi/zapdb/pb"
-	"github.com/luxfi/zapdb/y"
+	"lux.network/zapdb/pb"
+	"lux.network/zapdb/y"
 )
 
 const batchSize = 16 << 20 // 16 MB

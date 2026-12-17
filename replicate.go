@@ -19,7 +19,7 @@ import (
 
 	s3 "github.com/hanzos3/go"
 	"github.com/hanzos3/go/pkg/credentials"
-	"github.com/luxfi/age"
+	"lux.network/age"
 )
 
 // ReplicatorConfig configures encrypted streaming replication to S3.

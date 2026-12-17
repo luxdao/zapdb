@@ -16,7 +16,7 @@ import (
 
 	"github.com/stretchr/testify/require"
 
-	"github.com/luxfi/zapdb/pb"
+	"lux.network/zapdb/pb"
 )
 
 // This test will result in deadlock for commits before this.

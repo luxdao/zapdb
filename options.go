@@ -14,9 +14,9 @@ import (
 	"time"
 
 	"github.com/dgraph-io/ristretto/v2/z"
-	"github.com/luxfi/zapdb/options"
-	"github.com/luxfi/zapdb/table"
-	"github.com/luxfi/zapdb/y"
+	"lux.network/zapdb/options"
+	"lux.network/zapdb/table"
+	"lux.network/zapdb/y"
 )
 
 // Note: If you add a new option X make sure you also add a WithX method on Options.
